@@ -1,0 +1,20 @@
+# モデルファイル（サイズが大きいためリポジトリに含めない）
+*.gguf
+
+# ビルド生成物
+/qwen
+/go-qwen3.5
+*.exe
+*.out
+*.test
+
+# Go
+vendor/
+*.prof
+coverage.out
+
+# エディタ・OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
